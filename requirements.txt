@@ -1,0 +1,5 @@
+# Python 3.12 (mediapipe has no wheels for 3.14 yet)
+mediapipe>=0.10.14   # also installs opencv-contrib-python (provides cv2)
+numpy
+scipy
+sounddevice
